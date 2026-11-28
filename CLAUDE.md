@@ -116,8 +116,14 @@ committed directly to `main`.
 
 1. Branch from the remote tip: `git fetch && git switch -c <topic> origin/main`.
 2. Commit on the branch, with the `[AI-assisted]` prefix where applicable.
-3. Push the branch and open a PR: `git push -u origin <topic>`, then `gh pr create`.
-4. The project lead reviews and merges. Claude never pushes `main` and never merges.
+3. Push the branch and open a PR: `git push -u origin <topic>`, then `gh pr create --draft`.
+4. Give the user the PR URL, with: "After you review, click **Ready for review** at the bottom of
+   the PR, then merge." Do this every time a PR is created or pushed to.
+5. The project lead marks the PR ready and merges. Claude never runs `gh pr ready` unless asked
+   for that PR, never pushes `main`, and never merges. Leave the word "draft" out of PR text and
+   conversation; GitHub shows the status. If a PR already marked ready gets a substantive new
+   commit, return it with `gh pr ready --undo` (the log hash update and a conflict-only merge of
+   `main` are exempt).
 
 Once you have approved a commit, pushing its feature branch and opening or updating its PR is
 standing permission. Ask the project lead before any other push. Never force-push or hard-reset.

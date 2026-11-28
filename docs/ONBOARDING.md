@@ -138,7 +138,9 @@ them into a prompt.
    source. Verify facts about the club with a human. You are putting your name on this.
 4. **Run `/commit`.** It logs the AI session, commits on a feature branch, pushes that branch,
    and opens a pull request.
-5. **The project lead reviews and merges.** Nothing goes onto `main` directly. If the review
+5. **The project lead reviews and merges.** Pull requests that Claude opens start as drafts;
+   when the project lead has reviewed one, they click **Ready for review** and merge it. Nothing
+   goes onto `main` directly. If the review
    asks for changes, make them on the same branch and run `/commit` again; the PR updates.
 
 ---
