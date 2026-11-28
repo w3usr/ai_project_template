@@ -12,4 +12,4 @@
   `CLAUDE.md`; `README.md`; `docs/ONBOARDING.md`; this file.
 - **Nature of Contribution**: Edit, ported into this template's own wording.
 - **Human Review Status**: Pending review
-- **Git Hash**: pending
+- **Git Hash**: 353b92d, branch `per-pr-ai-log`
