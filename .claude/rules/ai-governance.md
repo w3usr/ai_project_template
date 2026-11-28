@@ -80,7 +80,10 @@ this section if there are none.}}
 
 ## AI Usage Logging Requirements
 
-**Every substantive AI session must be logged in `ai/ai_usage_log.md` before committing.**
+**Every substantive AI session must be logged before committing**, in the branch's own file,
+`ai/log/<year>/<YYYY-MM-DD>_<branch>.md` (one file per pull request, so that open pull requests
+never conflict over the log). `ai/ai_usage_log.md` keeps the log's header and any entries made
+before the per-PR files; `python3 ai/show_log.py` prints the whole log in time order.
 
 "Substantive" means the AI produced or reshaped content that lands in the repository. Asking
 Claude to explain what a git command does needs no entry. Having it draft a page of the club
