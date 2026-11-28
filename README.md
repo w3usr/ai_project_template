@@ -40,8 +40,8 @@ click **Use this template** on the GitHub repository page.
    Common ones: `{{PROJECT_NAME}}`, `{{PROJECT_TITLE}}`, `{{REPO_NAME}}`, `{{PROJECT_PERIOD}}`,
    the project lead, the advisor, the trustee, and `{{FUNDER}}`.
 
-   Then clear `ai/ai_usage_log.md` of every entry below its append marker. Those entries
-   belong to the template repository, and the new project's log starts empty.
+   Then clear `ai/ai_usage_log.md` of every entry below its marker, and delete `ai/log/`. Those
+   entries belong to the template repository, and the new project's log starts empty.
 
 2. **Decide the repository's visibility and record it.** `CLAUDE.md` has a section for this
    with criteria and a place for the decision, the date, and the reason. This template sets no
@@ -99,7 +99,7 @@ Claude session notices and offers to do it.
 | `.claude/rules/latex-writing.md` | Citation integrity, crediting students and funders, figures, build hygiene |
 | `.claude/rules/python-code.md` | Code standards, data handling, commit workflow |
 | `.claude/commands/commit.md` | The `/commit` slash command: logs the AI session, then commits each changed repo (submodules first) on a feature branch and opens a pull request for the project lead to review and merge |
-| `ai/ai_usage_log.md` | Append-only log of every substantive AI-assisted session |
+| `ai/log/` | The AI usage log: one file per pull request (`<year>/<date>_<branch>.md`), so open pull requests never conflict over it. `ai/ai_usage_log.md` holds the header and older entries; `ai/show_log.py` prints everything in time order |
 | `.gitignore` | Build artifacts, secrets, and bulk data for Python, LaTeX, and web projects |
 | `LICENSE`, `NOTICE` | CC BY 4.0, covering the scaffold itself. Replace both with the project's own license. |
 

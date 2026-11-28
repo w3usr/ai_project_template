@@ -66,7 +66,8 @@ Some projects add rule files of their own beyond the ones above. Where a project
 
 ### 1. Every substantive AI session gets logged before you commit
 
-The club keeps `ai/ai_usage_log.md` as an honest record of what AI did on this project. This
+The club keeps an AI usage log, one file per pull request under `ai/log/`, as an honest record of
+what AI did on this project. This
 is required by University of Scranton policy, by the HamSCI Generative AI Use Agreement, and
 by the funders behind some of our work. It also protects you: a documented, reviewed AI
 contribution is defensible, and an undocumented one is not.

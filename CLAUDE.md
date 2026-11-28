@@ -89,7 +89,9 @@ directories to match the project. The scaffold expects:
 |       |-- latex-writing.md          <- delete if no LaTeX
 |       `-- python-code.md            <- delete if no Python
 |-- ai/
-|   `-- ai_usage_log.md           <- mandatory AI session log
+|   |-- log/<year>/<date>_<branch>.md <- mandatory AI session log: one file per pull request
+|   |-- ai_usage_log.md           <- log header and policy; entries made before per-PR files
+|   `-- show_log.py               <- prints the whole log in time order
 |-- docs/
 |   |-- ONBOARDING.md             <- read this first
 |   `-- ai_policy_agreement/      <- sign before using AI tools
@@ -155,8 +157,8 @@ All AI-assisted work on this project must comply with `.claude/rules/ai-governan
 **Before any of it: sign the Generative AI Use Agreement in `docs/ai_policy_agreement/`.**
 Members who have not signed it do not run AI-assisted work on this project.
 
-One thing is non-negotiable: **every substantive AI session is logged in
-`ai/ai_usage_log.md` before the work is committed.** Use the `/commit` command, which does the
+One thing is non-negotiable: **every substantive AI session is logged before the
+work is committed**, in the branch's own file under `ai/log/`. Use the `/commit` command, which does the
 logging and committing in the right order.
 
 {{If this project has constraints of its own that AI work must respect, write them into a

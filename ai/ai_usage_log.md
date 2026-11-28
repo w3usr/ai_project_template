@@ -32,7 +32,12 @@ carries the actual running model ID.
 
 ---
 
-<!-- Append new entries below this line, newest at the bottom. -->
+**Where entries go.** Each pull request keeps its own log file,
+`ai/log/<year>/<YYYY-MM-DD>_<branch>.md`, so that open pull requests never conflict over the log.
+This file holds the log's header and the entries made before per-PR files; add nothing below.
+`python3 ai/show_log.py` prints the whole log in time order.
+
+<!-- Entries made before per-PR log files. Do not append here. -->
 
 ## [EXAMPLE: delete this entry] [2026-09-01 19:04 EDT]
 - **Tool**: Claude (Anthropic), claude-opus-5
